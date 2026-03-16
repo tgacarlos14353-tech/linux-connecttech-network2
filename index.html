@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Linux ConnectTech Network Infrastructure</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Linux ConnectTech Network Infrastructure</h1>
+
+<p>Infraestrutura de Rede Empresarial com Ubuntu Server</p>
+
+</header>
+
+
+<section class="topology">
+
+<h2>Topologia da Rede</h2>
+
+<div class="network">
+
+<div class="machine router">
+
+<h3>VM Router</h3>
+
+<p>Gateway da Rede</p>
+
+<p>IP: 172.16.50.1</p>
+
+</div>
+
+<div class="line"></div>
+
+<div class="machine server">
+
+<h3>VM Servidor</h3>
+
+<p>Servidor Web Apache</p>
+
+<p>IP: 172.16.50.10</p>
+
+</div>
+
+<div class="line"></div>
+
+<div class="machine client">
+
+<h3>VM Cliente</h3>
+
+<p>Cliente DHCP</p>
+
+<p>IP automático</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section class="monitor">
+
+<h2>Painel de Monitoramento</h2>
+
+<button onclick="verificarRede()">
+
+Verificar Infraestrutura
+
+</button>
+
+<div class="status">
+
+<p id="routerStatus"></p>
+
+<p id="serverStatus"></p>
+
+<p id="clientStatus"></p>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>Projeto: Linux ConnectTech Network</p>
+
+<p>Aluno: Patrick Alves</p>
+
+<p>Instituto de Gouveia</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
